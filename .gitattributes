@@ -1,0 +1,6 @@
+lib/firmwares/mlu220/firmware_sys.img filter=lfs diff=lfs merge=lfs -text
+lib/firmwares/mlu270/firmware_sys.img filter=lfs diff=lfs merge=lfs -text
+lib/firmwares/mlu290/firmware_sys.img filter=lfs diff=lfs merge=lfs -text
+lib/firmwares/mlu370/firmware_sys.img filter=lfs diff=lfs merge=lfs -text
+lib/firmwares/mlu580/firmware_sys.img filter=lfs diff=lfs merge=lfs -text
+lib/firmwares/mlu590/firmware_sys.img filter=lfs diff=lfs merge=lfs -text
