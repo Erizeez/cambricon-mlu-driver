@@ -1,4 +1,25 @@
-# # cambricon mlu driver适配说明
+# Cambricon MLU Driver：Linux 6.8 / MLU370 适配
+
+本仓库的目的是在 Linux 6.8 内核上维护和验证 MLU370 的社区驱动适配，
+为使用 MLU370 的开发、调试和硬件验证提供可复现的源码与记录。本仓库不是
+寒武纪官方 Release，也不代表厂商支持承诺。
+
+## 来源与版本
+
+- 驱动源码及 MLU370 固件来源：eulixOS Cambricon MLU Driver 社区镜像
+  [gitee.com/eulixos/cambricon-mlu-driver](https://gitee.com/eulixos/cambricon-mlu-driver)
+- 固定基线提交：`e1dc173442f13f82f0ff5d352d4f4a614f6b3d8c`
+- 基线驱动/固件版本：`5.10.13`
+- 本仓库在该基线上增加 Linux 6.8 兼容性修改，并记录 MLU370 实机验证结果。
+- 仓库内 `firmware_sys.img` 来自上述社区提交，没有单独的厂商签名。
+
+适配记录见 [`docs/linux-6.8-mlu370-port.md`](docs/linux-6.8-mlu370-port.md)。
+
+## 适用范围与注意事项
+
+当前适配重点是 Linux `6.8.0-100-generic` 与 MLU370。Linux 6.8 下 legacy
+P2PSHM/P2P 路径默认关闭；启用该路径前应完成专项验证。编译成功不等于在
+其他内核、发行版或 MLU 型号上已完成硬件验证。
 
 ## 1.1驱动源码目录介绍
 
